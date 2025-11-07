@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a1a1a">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Taximeter Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TAXIMETER"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#CCCCCC"
+            android:background="#2d2d2d"
+            android:padding="12dp"
+            android:letterSpacing="0.2"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Main Meter Display Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#000000"
+            android:layout_marginBottom="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <!-- Status Bar (HIRED/VACANT/TIME OFF) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="HIRED ●"
+                        android:textColor="#FF0000"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:layout_marginEnd="20dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="VACANT"
+                        android:textColor="#FFFFFF"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:layout_marginEnd="20dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="TIME OFF"
+                        android:textColor="#FFFFFF"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#333333"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- FARE Label -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="FARE"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Main Fare Display -->
+                <TextView
+                    android:id="@+id/tvSummaryTotalFare"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="29.80 DH"
+                    android:textSize="56sp"
+                    android:textStyle="bold"
+                    android:textColor="#FF0000"
+                    android:fontFamily="@font/digital_7"
+                    android:shadowColor="#FF0000"
+                    android:shadowDx="0"
+                    android:shadowDy="0"
+                    android:shadowRadius="20"
+                    android:letterSpacing="0.05"
+                    android:layout_marginBottom="20dp" />
+
+                <!-- EXTRAS Label -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="EXTRAS"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="4dp" />
+
+                <!-- Extras Amount (Distance Fare) -->
+                <TextView
+                    android:id="@+id/tvSummaryDistanceFare"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="9.80"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:textColor="#FF0000"
+                    android:fontFamily="@font/digital_7"
+                    android:shadowColor="#FF0000"
+                    android:shadowDx="0"
+                    android:shadowDy="0"
+                    android:shadowRadius="15"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="20dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#333333"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- Bottom Info Bar -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="DISTANCE:"
+                            android:textColor="#FF0000"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvSummaryDistance"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="12.5 KM"
+                            android:textSize="14sp"
+                            android:textColor="#FF0000"
+                            android:fontFamily="@font/digital_7"
+                            android:shadowColor="#FF0000"
+                            android:shadowDx="0"
+                            android:shadowDy="0"
+                            android:shadowRadius="8" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="TIME"
+                            android:textColor="#FF0000"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvSummaryTime"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="23:45"
+                            android:textSize="14sp"
+                            android:textColor="#FF0000"
+                            android:fontFamily="@font/digital_7"
+                            android:shadowColor="#FF0000"
+                            android:shadowDx="0"
+                            android:shadowDy="0"
+                            android:shadowRadius="8" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="end">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="RATE:"
+                            android:textColor="#FF0000"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2"
+                            android:textSize="14sp"
+                            android:textColor="#FF0000"
+                            android:fontFamily="@font/digital_7"
+                            android:shadowColor="#FF0000"
+                            android:shadowDx="0"
+                            android:shadowDy="0"
+                            android:shadowRadius="8" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Fare Breakdown Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#2d2d2d"
+            android:layout_marginBottom="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/fare_breakdown"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Base Fare Row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="12dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/base_fare"
+                        android:textSize="14sp"
+                        android:textColor="#CCCCCC" />
+
+                    <TextView
+                        android:id="@+id/tvSummaryBaseFare"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2.50 DH"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#FF0000"
+                        android:fontFamily="@font/digital_7"
+                        android:shadowColor="#FF0000"
+                        android:shadowDx="0"
+                        android:shadowDy="0"
+                        android:shadowRadius="6" />
+                </LinearLayout>
+
+                <!-- Time Fare Row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/time_fare"
+                        android:textSize="14sp"
+                        android:textColor="#CCCCCC" />
+
+                    <TextView
+                        android:id="@+id/tvSummaryTimeFare"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0.00 DH"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#FF0000"
+                        android:fontFamily="@font/digital_7"
+                        android:shadowColor="#FF0000"
+                        android:shadowDx="0"
+                        android:shadowDy="0"
+                        android:shadowRadius="6" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Control Buttons (Meter Style) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp"
+            android:gravity="center">
+
+            <Button
+                android:layout_width="70dp"
+                android:layout_height="50dp"
+                android:text="METER"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:backgroundTint="#CCCCCC"
+                android:textColor="#000000"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:layout_width="70dp"
+                android:layout_height="50dp"
+                android:text="TIME"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:backgroundTint="#CCCCCC"
+                android:textColor="#000000"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:layout_width="70dp"
+                android:layout_height="50dp"
+                android:text="EXTRAS"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:backgroundTint="#CCCCCC"
+                android:textColor="#000000"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:layout_width="70dp"
+                android:layout_height="50dp"
+                android:text="FUNC"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:backgroundTint="#CCCCCC"
+                android:textColor="#000000"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:layout_width="70dp"
+                android:layout_height="50dp"
+                android:text=""
+                android:backgroundTint="#FF3333" />
+        </LinearLayout>
+
+        <!-- Action Buttons -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNewTrip"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="@string/new_trip"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            app:cornerRadius="32dp"
+            app:icon="@drawable/ic_play"
+            app:iconGravity="textStart"
+            app:iconPadding="12dp"
+            android:backgroundTint="#FF0000"
+            android:textColor="#FFFFFF"
+            app:elevation="4dp"
+            android:layout_marginBottom="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnShareReceipt"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="@string/share_receipt"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            app:cornerRadius="32dp"
+            app:icon="@drawable/ic_share"
+            app:iconGravity="textStart"
+            app:iconPadding="12dp"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            app:strokeColor="#FF0000"
+            app:strokeWidth="2dp"
+            android:textColor="#FF0000"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+</ScrollView>

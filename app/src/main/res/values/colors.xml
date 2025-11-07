@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Palette TaxiHub -->
+    <color name="taxi_yellow">#FFD700</color>
+    <color name="taxi_yellow_dark">#FFC700</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    
+    <!-- Secondary Colors -->
+    <color name="gray_light">#D3D3D3</color>
+    <color name="gray_medium">#9E9E9E</color>
+    <color name="gray_dark">#343A40</color>
+    <color name="red">#FF0000</color>
+    <color name="red_dark">#CC0000</color>
+    <color name="blue">#007BFF</color>
+    <color name="blue_dark">#0056B3</color>
+    <color name="green">#28A745</color>
+    <color name="green_dark">#1E7E34</color>
+    <color name="blue_light">#E0F7FF</color>
+    <color name="yellow_light">#FFF9E6</color>
+    
+    <!-- Theme Colors -->
+    <color name="colorPrimary">@color/taxi_yellow</color>
+    <color name="colorPrimaryDark">@color/taxi_yellow_dark</color>
+    <color name="colorPrimaryVariant">#FFB700</color>
+    <color name="colorAccent">@color/blue</color>
+    <color name="colorSecondary">@color/blue</color>
+    <color name="colorSecondaryVariant">@color/blue_dark</color>
+    
+    <!-- Status Colors -->
+    <color name="status_active">#4CAF50</color>
+    <color name="status_inactive">#F44336</color>
+    <color name="status_warning">#FF9800</color>
+    <color name="status_success">#00C853</color>
+    <color name="status_error">#D32F2F</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#F5F5F5</color>
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_dark">#212121</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_black">#000000</color>
+    
+    <!-- Overlay & Shadows -->
+    <color name="overlay_dark">#80000000</color>
+    <color name="overlay_light">#40FFFFFF</color>
+    <color name="shadow">#33000000</color>
+    
+    <!-- Dividers & Borders -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border_light">#CCCCCC</color>
+    
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+</resources>

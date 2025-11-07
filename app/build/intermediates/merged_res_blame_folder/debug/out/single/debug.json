@@ -1,0 +1,170 @@
+[
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_bottom_panel_background.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\bottom_panel_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_scan.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_star.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_star.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_stop.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_stop.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\font_digital_7.ttf.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\font\\digital_7.ttf"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_taxi.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_taxi.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_call_button_background.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\call_button_background.xml"
+    },
+    {
+        "merged": "com.taxihub.app-merged_res-42:/drawable_ic_verified.png.flat",
+        "source": "com.taxihub.app-main-44:/drawable/ic_verified.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_rating_background.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\rating_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_experience.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_experience.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_driver.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_driver.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_arrow_right.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_arrow_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_drivers_license.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\drivers_license.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_phone_call.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_phone_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\layout_activity_trip_summary.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\layout\\activity_trip_summary.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_share.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_share.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_qr_code_background.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\qr_code_background.xml"
+    },
+    {
+        "merged": "com.taxihub.app-merged_res-42:/layout_activity_driver_profile.xml.flat",
+        "source": "com.taxihub.app-main-44:/layout/activity_driver_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_distance.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_distance.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_driver.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\driver.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_play.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_age_group.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\age_group.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_money.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_money.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_work.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_work.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_gradient_header_background.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\gradient_header_background.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_phone.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_phone.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_time.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_time.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_info_item_background.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\info_item_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_license.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_license.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_circle_white_blur.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\circle_white_blur.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_ic_age.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\ic_age.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\drawable_circle_background.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\drawable\\circle_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-merged_res-42:\\layout_activity_driver_profile.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\layout\\activity_driver_profile.xml"
+    }
+]
