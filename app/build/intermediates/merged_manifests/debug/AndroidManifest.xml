@@ -80,15 +80,22 @@
             android:value="AIzaSyBbZFFh3itefek-FSpOllGF1-8kpTE55hc" />
 
         <activity
-            android:name="com.taxihub.MainActivity"
+            android:name="com.taxihub.OnboardingActivity"
+            android:configChanges="orientation|screenSize"
             android:exported="true"
             android:screenOrientation="portrait"
-            android:theme="@style/Theme.TaxiHub.NoActionBar" >
+            android:theme="@style/Theme.Taximeter.Fullscreen" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+        </activity>
+        <activity
+            android:name="com.taxihub.MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaxiHub.NoActionBar" >
         </activity>
         <activity
             android:name="com.taxihub.DriverProfileActivity"

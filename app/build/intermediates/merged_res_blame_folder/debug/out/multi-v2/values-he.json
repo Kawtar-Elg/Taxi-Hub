@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.taxihub.app-mergeDebugResources-40:/values-he/values-he.xml",
+            "outputFile": "com.taxihub.app-mergeDebugResources-43:/values-he/values-he.xml",
             "map": [
                 {
                     "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\95d1e0ccaf56501234731369ab35da9c\\transformed\\zxing-android-embedded-4.3.0\\res\\values-he\\values-he.xml",

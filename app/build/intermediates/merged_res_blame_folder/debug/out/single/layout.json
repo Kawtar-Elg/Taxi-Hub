@@ -1,18 +1,30 @@
 [
     {
-        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-mergeDebugResources-41:\\layout\\activity_driver_profile.xml",
-        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\layout\\activity_driver_profile.xml"
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-mergeDebugResources-44:\\layout\\activity_onboarding.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-47:\\layout\\activity_onboarding.xml"
     },
     {
-        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-mergeDebugResources-41:\\layout\\activity_main.xml",
-        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\layout\\activity_main.xml"
+        "merged": "com.taxihub.app-mergeDebugResources-44:/layout/item_onboarding.xml",
+        "source": "com.taxihub.app-main-47:/layout/item_onboarding.xml"
     },
     {
-        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-mergeDebugResources-41:\\layout\\activity_trip_summary.xml",
-        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\layout\\activity_trip_summary.xml"
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-mergeDebugResources-44:\\layout\\item_onboarding.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-47:\\layout\\item_onboarding.xml"
     },
     {
-        "merged": "com.taxihub.app-mergeDebugResources-41:/layout/activity_main.xml",
-        "source": "com.taxihub.app-main-44:/layout/activity_main.xml"
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-mergeDebugResources-44:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-47:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-mergeDebugResources-44:\\layout\\activity_trip_summary.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-47:\\layout\\activity_trip_summary.xml"
+    },
+    {
+        "merged": "com.taxihub.app-mergeDebugResources-44:/layout/activity_onboarding.xml",
+        "source": "com.taxihub.app-main-47:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-mergeDebugResources-44:\\layout\\activity_driver_profile.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-47:\\layout\\activity_driver_profile.xml"
     }
 ]

@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.taxihub.app-mergeDebugResources-40:/values-h360dp-land-v13/values-h360dp-land-v13.xml",
+            "outputFile": "com.taxihub.app-mergeDebugResources-43:/values-h360dp-land-v13/values-h360dp-land-v13.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\eccf586e0ab54f6af9e598273dc0a6d9\\transformed\\material-1.12.0\\res\\values-h360dp-land-v13\\values-h360dp-land-v13.xml",
+                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\32d37733358be13be96d1159931937ff\\transformed\\material-1.13.0\\res\\values-h360dp-land-v13\\values-h360dp-land-v13.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10",
                         "startColumns": "4,4,4,4,4,4,4,4,4",

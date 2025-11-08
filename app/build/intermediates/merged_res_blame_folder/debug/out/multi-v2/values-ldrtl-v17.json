@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.taxihub.app-mergeDebugResources-40:/values-ldrtl-v17/values-ldrtl-v17.xml",
+            "outputFile": "com.taxihub.app-mergeDebugResources-43:/values-ldrtl-v17/values-ldrtl-v17.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\eccf586e0ab54f6af9e598273dc0a6d9\\transformed\\material-1.12.0\\res\\values-ldrtl-v17\\values-ldrtl-v17.xml",
+                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\32d37733358be13be96d1159931937ff\\transformed\\material-1.13.0\\res\\values-ldrtl-v17\\values-ldrtl-v17.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",
