@@ -12,7 +12,7 @@
         "source": "C:\\Users\\pc\\.gradle\\daemon\\9.0-milestone-1\\com.taxihub.app-main-44:\\layout\\activity_trip_summary.xml"
     },
     {
-        "merged": "com.taxihub.app-mergeDebugResources-41:/layout/activity_driver_profile.xml",
-        "source": "com.taxihub.app-main-44:/layout/activity_driver_profile.xml"
+        "merged": "com.taxihub.app-mergeDebugResources-41:/layout/activity_main.xml",
+        "source": "com.taxihub.app-main-44:/layout/activity_main.xml"
     }
 ]

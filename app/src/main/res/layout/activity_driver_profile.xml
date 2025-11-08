@@ -97,8 +97,7 @@
                             android:layout_height="20dp"
                             android:src="@drawable/ic_verified"
                             android:contentDescription="verified badge"
-                            android:layout_gravity="center"
-                          />
+                            android:layout_gravity="center" />
                     </androidx.cardview.widget.CardView>
                 </androidx.constraintlayout.widget.ConstraintLayout>
 
@@ -499,12 +498,15 @@
                         </LinearLayout>
 
                         <ImageView
+                            android:id="@+id/ivCallButton"
                             android:layout_width="40dp"
                             android:layout_height="40dp"
                             android:src="@drawable/ic_phone_call"
                             android:contentDescription="call button"
                             android:background="@drawable/call_button_background"
                             android:padding="8dp"
+                            android:clickable="true"
+                            android:focusable="true"
                             app:tint="@color/white" />
                     </LinearLayout>
                 </LinearLayout>

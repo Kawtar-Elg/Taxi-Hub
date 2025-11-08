@@ -41,6 +41,7 @@ class MainActivity : AppCompatActivity(), OnMapReadyCallback, EasyPermissions.Pe
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+
         
         NotificationHelper.createNotificationChannel(this)
         fusedLocationClient = LocationServices.getFusedLocationProviderClient(this)

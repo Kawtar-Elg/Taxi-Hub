@@ -76,7 +76,9 @@ id btnNewTrip
 id btnShareReceipt
 id btnStartStop
 id btnViewProfile
+id cardView
 id headerBackground
+id ivCallButton
 id ivDriverPhoto
 id ivDriverProfile
 id ivQRCode
@@ -178,5 +180,6 @@ style ButtonDanger
 style ButtonPrimary
 style CircleImageStyle
 style Theme.TaxiHub
+style Theme.TaxiHub.NoActionBar
 xml backup_rules
 xml data_extraction_rules

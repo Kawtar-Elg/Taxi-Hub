@@ -25,6 +25,9 @@ public final class ActivityDriverProfileBinding implements ViewBinding {
   public final ImageView headerBackground;
 
   @NonNull
+  public final ImageView ivCallButton;
+
+  @NonNull
   public final ShapeableImageView ivDriverPhoto;
 
   @NonNull
@@ -49,13 +52,14 @@ public final class ActivityDriverProfileBinding implements ViewBinding {
   public final TextView tvProfileRating;
 
   private ActivityDriverProfileBinding(@NonNull ScrollView rootView,
-      @NonNull ImageView headerBackground, @NonNull ShapeableImageView ivDriverPhoto,
-      @NonNull ImageView ivQRCode, @NonNull TextView tvProfileAge,
-      @NonNull TextView tvProfileExperience, @NonNull TextView tvProfileLicense,
-      @NonNull TextView tvProfileName, @NonNull TextView tvProfilePhone,
-      @NonNull TextView tvProfileRating) {
+      @NonNull ImageView headerBackground, @NonNull ImageView ivCallButton,
+      @NonNull ShapeableImageView ivDriverPhoto, @NonNull ImageView ivQRCode,
+      @NonNull TextView tvProfileAge, @NonNull TextView tvProfileExperience,
+      @NonNull TextView tvProfileLicense, @NonNull TextView tvProfileName,
+      @NonNull TextView tvProfilePhone, @NonNull TextView tvProfileRating) {
     this.rootView = rootView;
     this.headerBackground = headerBackground;
+    this.ivCallButton = ivCallButton;
     this.ivDriverPhoto = ivDriverPhoto;
     this.ivQRCode = ivQRCode;
     this.tvProfileAge = tvProfileAge;
@@ -96,6 +100,12 @@ public final class ActivityDriverProfileBinding implements ViewBinding {
       id = R.id.headerBackground;
       ImageView headerBackground = ViewBindings.findChildViewById(rootView, id);
       if (headerBackground == null) {
+        break missingId;
+      }
+
+      id = R.id.ivCallButton;
+      ImageView ivCallButton = ViewBindings.findChildViewById(rootView, id);
+      if (ivCallButton == null) {
         break missingId;
       }
 
@@ -147,7 +157,7 @@ public final class ActivityDriverProfileBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityDriverProfileBinding((ScrollView) rootView, headerBackground,
+      return new ActivityDriverProfileBinding((ScrollView) rootView, headerBackground, ivCallButton,
           ivDriverPhoto, ivQRCode, tvProfileAge, tvProfileExperience, tvProfileLicense,
           tvProfileName, tvProfilePhone, tvProfileRating);
     }

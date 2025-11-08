@@ -8,6 +8,7 @@ import android.widget.ImageButton;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.cardview.widget.CardView;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
@@ -29,6 +30,9 @@ public final class ActivityMainBinding implements ViewBinding {
   public final ImageButton btnViewProfile;
 
   @NonNull
+  public final CardView cardView;
+
+  @NonNull
   public final ShapeableImageView ivDriverProfile;
 
   @NonNull
@@ -48,12 +52,13 @@ public final class ActivityMainBinding implements ViewBinding {
 
   private ActivityMainBinding(@NonNull CoordinatorLayout rootView,
       @NonNull MaterialButton btnStartStop, @NonNull ImageButton btnViewProfile,
-      @NonNull ShapeableImageView ivDriverProfile, @NonNull TextView tvDistance,
-      @NonNull TextView tvDriverName, @NonNull TextView tvDriverRating, @NonNull TextView tvFare,
-      @NonNull TextView tvTime) {
+      @NonNull CardView cardView, @NonNull ShapeableImageView ivDriverProfile,
+      @NonNull TextView tvDistance, @NonNull TextView tvDriverName,
+      @NonNull TextView tvDriverRating, @NonNull TextView tvFare, @NonNull TextView tvTime) {
     this.rootView = rootView;
     this.btnStartStop = btnStartStop;
     this.btnViewProfile = btnViewProfile;
+    this.cardView = cardView;
     this.ivDriverProfile = ivDriverProfile;
     this.tvDistance = tvDistance;
     this.tvDriverName = tvDriverName;
@@ -101,6 +106,12 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.cardView;
+      CardView cardView = ViewBindings.findChildViewById(rootView, id);
+      if (cardView == null) {
+        break missingId;
+      }
+
       id = R.id.ivDriverProfile;
       ShapeableImageView ivDriverProfile = ViewBindings.findChildViewById(rootView, id);
       if (ivDriverProfile == null) {
@@ -138,7 +149,7 @@ public final class ActivityMainBinding implements ViewBinding {
       }
 
       return new ActivityMainBinding((CoordinatorLayout) rootView, btnStartStop, btnViewProfile,
-          ivDriverProfile, tvDistance, tvDriverName, tvDriverRating, tvFare, tvTime);
+          cardView, ivDriverProfile, tvDistance, tvDriverName, tvDriverRating, tvFare, tvTime);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

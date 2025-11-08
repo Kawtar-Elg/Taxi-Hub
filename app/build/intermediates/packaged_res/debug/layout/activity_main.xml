@@ -19,67 +19,68 @@ IMPORTANT: Download a 7-segment LED font and add it to your project:
 
     <!-- Driver Profile Card - Top -->
     <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_gravity="top"
         android:layout_margin="16dp"
+        app:cardBackgroundColor="@color/black"
         app:cardCornerRadius="12dp"
-        app:cardElevation="8dp"
-        app:cardBackgroundColor="#2d2d2d"
-        android:layout_gravity="top">
+        app:cardElevation="8dp">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:padding="12dp"
-            android:gravity="center_vertical">
+            android:padding="12dp">
 
             <com.google.android.material.imageview.ShapeableImageView
                 android:id="@+id/ivDriverProfile"
                 android:layout_width="50dp"
                 android:layout_height="50dp"
-                android:src="@drawable/driver"
+                android:layout_margin="8dp"
+                android:backgroundTintMode="src_over"
                 android:contentDescription="@string/driver_profile"
-                android:scaleType="centerCrop"
                 android:elevation="6dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/driver"
                 app:shapeAppearanceOverlay="@style/CircleImageStyle"
                 app:strokeColor="@color/taxi_yellow"
-                app:strokeWidth="3dp"
-                android:layout_margin="8dp"
-                android:backgroundTintMode="src_over" />
+                app:strokeWidth="3dp" />
 
             <LinearLayout
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
                 android:layout_weight="1"
-                android:orientation="vertical"
-                android:layout_marginStart="12dp">
+                android:orientation="vertical">
 
                 <TextView
                     android:id="@+id/tvDriverName"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/default_driver_name"
+                    android:textColor="#FFFFFF"
                     android:textSize="16sp"
-                    android:textStyle="bold"
-                    android:textColor="#FFFFFF" />
+                    android:textStyle="bold" />
 
                 <TextView
                     android:id="@+id/tvDriverRating"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/default_driver_rating"
-                    android:textSize="12sp"
-                    android:textColor="#CCCCCC" />
+                    android:textColor="#CCCCCC"
+                    android:textSize="12sp" />
             </LinearLayout>
 
             <ImageButton
                 android:id="@+id/btnViewProfile"
                 android:layout_width="40dp"
                 android:layout_height="40dp"
-                android:src="@drawable/ic_arrow_right"
                 android:background="?attr/selectableItemBackgroundBorderless"
                 android:contentDescription="@string/driver_profile"
+                android:src="@drawable/ic_arrow_right"
                 app:tint="#FFFFFF" />
         </LinearLayout>
     </androidx.cardview.widget.CardView>
