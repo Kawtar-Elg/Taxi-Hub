@@ -29,301 +29,334 @@
 17    <uses-permission android:name="android.permission.CALL_PHONE" />
 17-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:11:5-69
 17-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:11:22-66
-18
-19    <uses-feature
-19-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:13:5-15:36
-20        android:name="android.hardware.location.gps"
-20-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:14:9-53
-21        android:required="false" />
-21-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:15:9-33
-22    <uses-feature
-22-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:16:5-18:36
-23        android:name="android.hardware.telephony"
-23-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:17:9-50
-24        android:required="false" />
-24-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:18:9-33
-25
-26    <!-- Include required permissions for Google Maps API to run. -->
-27    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-27-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:23:5-79
-27-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:23:22-76
-28
-29    <uses-feature
-29-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:26:5-28:35
-30        android:glEsVersion="0x00020000"
-30-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:27:9-41
-31        android:required="true" />
-31-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:28:9-32
-32
-33    <queries>
-33-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:30:5-34:15
-34
-35        <!-- Needs to be explicitly declared on Android R+ -->
-36        <package android:name="com.google.android.apps.maps" />
-36-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:33:9-64
-36-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:33:18-61
-37    </queries>
-38
-39    <permission
-39-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
-40        android:name="com.taxihub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-40-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
-41        android:protectionLevel="signature" />
-41-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
-42
-43    <uses-permission android:name="com.taxihub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-43-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
-43-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
-44    <uses-permission android:name="android.permission.CAMERA" /> <!-- Don't require camera, as this requires a rear camera. This allows it to work on the Nexus 7 -->
-44-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
-44-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:22-62
-45    <uses-feature
-45-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
-46        android:name="android.hardware.camera"
-46-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:26:9-47
-47        android:required="false" />
-47-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:27:9-33
-48    <uses-feature
-48-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
-49        android:name="android.hardware.camera.front"
-49-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
-50        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
-50-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
-51    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
-52    <uses-feature
-52-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
-53        android:name="android.hardware.camera.autofocus"
-53-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
-54        android:required="false" />
-54-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
-55    <uses-feature
-55-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
-56        android:name="android.hardware.camera.flash"
-56-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
-57        android:required="false" />
-57-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
-58    <uses-feature
-58-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
-59        android:name="android.hardware.screen.landscape"
-59-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
-60        android:required="false" />
-60-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
-61    <uses-feature
-61-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
-62        android:name="android.hardware.wifi"
-62-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
-63        android:required="false" />
-63-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
-64
-65    <application
-65-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:20:5-74:19
-66        android:allowBackup="true"
-66-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:21:9-35
-67        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-67-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
-68        android:dataExtractionRules="@xml/data_extraction_rules"
-68-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:22:9-65
-69        android:debuggable="true"
-70        android:extractNativeLibs="false"
-71        android:fullBackupContent="@xml/backup_rules"
-71-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:23:9-54
-72        android:icon="@mipmap/ic_launcher_round"
-72-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:24:9-49
-73        android:label="@string/app_name"
-73-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:25:9-41
-74        android:roundIcon="@mipmap/ic_launcher_round"
-74-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:26:9-54
-75        android:supportsRtl="true"
-75-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:27:9-35
-76        android:testOnly="true"
-77        android:theme="@style/Theme.TaxiHub" >
-77-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:28:9-45
-78        <meta-data
-78-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:31:9-33:71
-79            android:name="com.google.android.geo.API_KEY"
-79-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:32:13-58
-80            android:value="AIzaSyBbZFFh3itefek-FSpOllGF1-8kpTE55hc" />
-80-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:33:13-68
-81
-82        <activity
-82-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:36:9-46:20
-83            android:name="com.taxihub.OnboardingActivity"
-83-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:37:13-47
-84            android:configChanges="orientation|screenSize"
-84-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:40:13-59
-85            android:exported="true"
-85-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:41:13-36
-86            android:screenOrientation="portrait"
-86-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:38:13-49
-87            android:theme="@style/Theme.Taximeter.Fullscreen" >
-87-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:39:13-62
+18    <uses-permission android:name="android.permission.CAMERA" />
+18-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:12:5-65
+18-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:12:22-62
+19    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+19-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:13:5-76
+19-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:13:22-73
+20
+21    <uses-feature
+21-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:16:5-18:36
+22        android:name="android.hardware.location.gps"
+22-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:17:9-53
+23        android:required="false" />
+23-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:18:9-33
+24    <uses-feature
+24-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:19:5-21:36
+25        android:name="android.hardware.telephony"
+25-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:20:9-50
+26        android:required="false" />
+26-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:21:9-33
+27    <uses-feature
+27-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:22:5-24:36
+28        android:name="android.hardware.camera"
+28-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:23:9-47
+29        android:required="false" />
+29-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:24:9-33
+30
+31    <!-- Include required permissions for Google Maps API to run. -->
+32    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+32-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:20:5-78
+32-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:20:22-76
+33
+34    <uses-feature
+34-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:22:5-24:33
+35        android:glEsVersion="0x00020000"
+35-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:23:8-40
+36        android:required="true" />
+36-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:24:8-31
+37
+38    <queries>
+38-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:27:5-30:15
+39
+40        <!-- Needs to be explicitly declared on Android R+ -->
+41        <package android:name="com.google.android.apps.maps" />
+41-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:29:7-61
+41-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:29:16-59
+42    </queries>
+43
+44    <permission
+44-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+45        android:name="com.taxihub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+45-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+46        android:protectionLevel="signature" />
+46-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+47
+48    <uses-permission android:name="com.taxihub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+48-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+48-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+49
+50    <uses-feature
+50-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+51        android:name="android.hardware.camera.front"
+51-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+52        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+52-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+53    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+54    <uses-feature
+54-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+55        android:name="android.hardware.camera.autofocus"
+55-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
+56        android:required="false" />
+56-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
+57    <uses-feature
+57-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+58        android:name="android.hardware.camera.flash"
+58-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+59        android:required="false" />
+59-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+60    <uses-feature
+60-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+61        android:name="android.hardware.screen.landscape"
+61-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+62        android:required="false" />
+62-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+63    <uses-feature
+63-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+64        android:name="android.hardware.wifi"
+64-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+65        android:required="false" />
+65-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+66
+67    <application
+67-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:26:5-99:19
+68        android:allowBackup="true"
+68-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:27:9-35
+69        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+69-->[androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+70        android:dataExtractionRules="@xml/data_extraction_rules"
+70-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:28:9-65
+71        android:debuggable="true"
+72        android:extractNativeLibs="false"
+73        android:fullBackupContent="@xml/backup_rules"
+73-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:29:9-54
+74        android:icon="@mipmap/ic_launcher_round"
+74-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:30:9-49
+75        android:label="@string/app_name"
+75-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:31:9-41
+76        android:roundIcon="@mipmap/ic_launcher_round"
+76-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:32:9-54
+77        android:supportsRtl="true"
+77-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:33:9-35
+78        android:testOnly="true"
+79        android:theme="@style/Theme.TaxiHub" >
+79-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:34:9-45
+80        <meta-data
+80-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:37:9-39:71
+81            android:name="com.google.android.geo.API_KEY"
+81-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:38:13-58
+82            android:value="AIzaSyBbZFFh3itefek-FSpOllGF1-8kpTE55hc" />
+82-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:39:13-68
+83
+84        <activity
+84-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:42:9-50:20
+85            android:name="com.taxihub.SplashActivity"
+85-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:43:13-43
+86            android:exported="true"
+86-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:44:13-36
+87            android:theme="@style/Theme.AppCompat.Light.NoActionBar" >
+87-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:45:13-69
 88            <intent-filter>
-88-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:42:13-45:29
+88-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:46:13-49:29
 89                <action android:name="android.intent.action.MAIN" />
-89-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:43:17-69
-89-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:43:25-66
+89-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:47:17-69
+89-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:47:25-66
 90
 91                <category android:name="android.intent.category.LAUNCHER" />
-91-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:44:17-77
-91-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:44:27-74
+91-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:48:17-77
+91-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:48:27-74
 92            </intent-filter>
 93        </activity>
 94        <activity
-94-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:48:9-53:20
-95            android:name="com.taxihub.MainActivity"
-95-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:49:13-41
-96            android:exported="false"
-96-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:50:13-37
-97            android:screenOrientation="portrait"
-97-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:51:13-49
-98            android:theme="@style/Theme.TaxiHub.NoActionBar" >
-98-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:52:13-61
-99        </activity>
-100        <activity
-100-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:56:9-60:58
-101            android:name="com.taxihub.DriverProfileActivity"
-101-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:57:13-50
-102            android:exported="false"
-102-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:58:13-37
-103            android:parentActivityName="com.taxihub.MainActivity"
-103-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:60:13-55
-104            android:screenOrientation="portrait" />
-104-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:59:13-49
-105        <activity
-105-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:62:9-66:58
-106            android:name="com.taxihub.TripSummaryActivity"
-106-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:63:13-48
-107            android:exported="false"
-107-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:64:13-37
-108            android:parentActivityName="com.taxihub.MainActivity"
-108-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:66:13-55
-109            android:screenOrientation="portrait" />
-109-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:65:13-49
-110
-111        <service
-111-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:68:9-72:56
-112            android:name="com.taxihub.services.LocationTrackingService"
-112-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:69:13-61
-113            android:enabled="true"
-113-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:70:13-35
+94-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:55:9-65:20
+95            android:name="com.taxihub.OnboardingActivity"
+95-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:56:13-47
+96            android:configChanges="orientation|screenSize"
+96-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:59:13-59
+97            android:exported="true"
+97-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:60:13-36
+98            android:screenOrientation="portrait"
+98-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:57:13-49
+99            android:theme="@style/Theme.Taximeter.Fullscreen" >
+99-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:58:13-62
+100            <intent-filter>
+100-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:46:13-49:29
+101                <action android:name="android.intent.action.MAIN" />
+101-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:47:17-69
+101-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:47:25-66
+102
+103                <category android:name="android.intent.category.LAUNCHER" />
+103-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:48:17-77
+103-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:48:27-74
+104            </intent-filter>
+105        </activity>
+106        <activity
+106-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:67:9-72:20
+107            android:name="com.taxihub.MainActivity"
+107-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:68:13-41
+108            android:exported="false"
+108-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:69:13-37
+109            android:screenOrientation="portrait"
+109-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:70:13-49
+110            android:theme="@style/Theme.TaxiHub.NoActionBar" >
+110-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:71:13-61
+111        </activity>
+112        <activity
+112-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:74:9-78:40
+113            android:name="com.taxihub.UpdateDriverNameActivity"
+113-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:75:13-53
 114            android:exported="false"
-114-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:71:13-37
-115            android:foregroundServiceType="location" />
-115-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:72:13-53
-116
+114-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:78:13-37
+115            android:screenOrientation="portrait"
+115-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:76:13-49
+116            android:theme="@style/Theme.TaxiHub.NoActionBar" />
+116-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:77:13-61
 117        <activity
-117-->[pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:12:9-16:66
-118            android:name="pub.devrel.easypermissions.AppSettingsDialogHolderActivity"
-118-->[pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:13:13-86
+117-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:81:9-85:58
+118            android:name="com.taxihub.DriverProfileActivity"
+118-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:82:13-50
 119            android:exported="false"
-119-->[pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:14:13-37
-120            android:label=""
-120-->[pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:15:13-29
-121            android:theme="@style/EasyPermissions.Transparent" /> <!-- Needs to be explicitly declared on P+ -->
-121-->[pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:16:13-63
-122        <uses-library
-122-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:39:9-41:40
-123            android:name="org.apache.http.legacy"
-123-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:40:13-50
-124            android:required="false" />
-124-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:41:13-37
-125
-126        <activity
-126-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
-127            android:name="com.google.android.gms.common.api.GoogleApiActivity"
-127-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
-128            android:exported="false"
-128-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
-129            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
-129-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
-130
-131        <meta-data
-131-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
-132            android:name="com.google.android.gms.version"
-132-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
-133            android:value="@integer/google_play_services_version" />
-133-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
-134
-135        <provider
-135-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
-136            android:name="androidx.startup.InitializationProvider"
-136-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
-137            android:authorities="com.taxihub.androidx-startup"
-137-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
-138            android:exported="false" >
-138-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
-139            <meta-data
-139-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
-140                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-140-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
-141                android:value="androidx.startup" />
-141-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
-142            <meta-data
-142-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\e84a61e45858ccd9cd4cf34e0516e97a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
-143                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-143-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\e84a61e45858ccd9cd4cf34e0516e97a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
-144                android:value="androidx.startup" />
-144-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\e84a61e45858ccd9cd4cf34e0516e97a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
-145            <meta-data
-145-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
-146                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-146-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
-147                android:value="androidx.startup" />
-147-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
-148        </provider>
-149
-150        <receiver
-150-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
-151            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-151-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
-152            android:directBootAware="false"
-152-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
-153            android:enabled="true"
-153-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
-154            android:exported="true"
-154-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
-155            android:permission="android.permission.DUMP" >
-155-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
-156            <intent-filter>
-156-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
-157                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-157-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
-157-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
-158            </intent-filter>
-159            <intent-filter>
-159-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
-160                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-160-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
-160-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
-161            </intent-filter>
-162            <intent-filter>
-162-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
-163                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-163-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
-163-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
-164            </intent-filter>
-165            <intent-filter>
-165-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
-166                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-166-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
-166-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
-167            </intent-filter>
-168        </receiver>
-169
-170        <activity
-170-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
-171            android:name="com.journeyapps.barcodescanner.CaptureActivity"
-171-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
-172            android:clearTaskOnLaunch="true"
-172-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
-173            android:screenOrientation="sensorLandscape"
-173-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
-174            android:stateNotNeeded="true"
-174-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
-175            android:theme="@style/zxing_CaptureTheme"
-175-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
-176            android:windowSoftInputMode="stateAlwaysHidden" />
-176-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
-177    </application>
-178
-179</manifest>
+119-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:83:13-37
+120            android:parentActivityName="com.taxihub.MainActivity"
+120-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:85:13-55
+121            android:screenOrientation="portrait" />
+121-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:84:13-49
+122        <activity
+122-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:87:9-91:58
+123            android:name="com.taxihub.TripSummaryActivity"
+123-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:88:13-48
+124            android:exported="false"
+124-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:89:13-37
+125            android:parentActivityName="com.taxihub.MainActivity"
+125-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:91:13-55
+126            android:screenOrientation="portrait" />
+126-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:90:13-49
+127
+128        <service
+128-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:93:9-97:56
+129            android:name="com.taxihub.services.LocationTrackingService"
+129-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:94:13-61
+130            android:enabled="true"
+130-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:95:13-35
+131            android:exported="false"
+131-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:96:13-37
+132            android:foregroundServiceType="location" />
+132-->C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:97:13-53
+133
+134        <activity
+134-->[pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:12:9-16:66
+135            android:name="pub.devrel.easypermissions.AppSettingsDialogHolderActivity"
+135-->[pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:13:13-86
+136            android:exported="false"
+136-->[pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:14:13-37
+137            android:label=""
+137-->[pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:15:13-29
+138            android:theme="@style/EasyPermissions.Transparent" /> <!-- Needs to be explicitly declared on P+ -->
+138-->[pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:16:13-63
+139        <uses-library
+139-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:33:7-86
+140            android:name="org.apache.http.legacy"
+140-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:33:21-58
+141            android:required="false" />
+141-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:33:59-83
+142
+143        <activity
+143-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+144            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+144-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+145            android:exported="false"
+145-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+146            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+146-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+147
+148        <meta-data
+148-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+149            android:name="com.google.android.gms.version"
+149-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+150            android:value="@integer/google_play_services_version" />
+150-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+151
+152        <provider
+152-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+153            android:name="androidx.startup.InitializationProvider"
+153-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+154            android:authorities="com.taxihub.androidx-startup"
+154-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+155            android:exported="false" >
+155-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+156            <meta-data
+156-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+157                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+157-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+158                android:value="androidx.startup" />
+158-->[androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+159            <meta-data
+159-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\e84a61e45858ccd9cd4cf34e0516e97a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+160                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+160-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\e84a61e45858ccd9cd4cf34e0516e97a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+161                android:value="androidx.startup" />
+161-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\e84a61e45858ccd9cd4cf34e0516e97a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+162            <meta-data
+162-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+163                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+163-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+164                android:value="androidx.startup" />
+164-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+165        </provider>
+166
+167        <receiver
+167-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+168            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+168-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+169            android:directBootAware="false"
+169-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+170            android:enabled="true"
+170-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+171            android:exported="true"
+171-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+172            android:permission="android.permission.DUMP" >
+172-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+173            <intent-filter>
+173-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+174                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+174-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+174-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+175            </intent-filter>
+176            <intent-filter>
+176-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+177                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+177-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+177-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+178            </intent-filter>
+179            <intent-filter>
+179-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+180                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+180-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+180-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+181            </intent-filter>
+182            <intent-filter>
+182-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+183                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+183-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+183-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+184            </intent-filter>
+185        </receiver>
+186
+187        <activity
+187-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+188            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+188-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+189            android:clearTaskOnLaunch="true"
+189-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+190            android:screenOrientation="sensorLandscape"
+190-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+191            android:stateNotNeeded="true"
+191-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+192            android:theme="@style/zxing_CaptureTheme"
+192-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+193            android:windowSoftInputMode="stateAlwaysHidden" />
+193-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+194    </application>
+195
+196</manifest>

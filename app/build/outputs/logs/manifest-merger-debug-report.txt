@@ -1,22 +1,23 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:2:1-76:12
-INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:2:1-76:12
-INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:2:1-76:12
-INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:2:1-76:12
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:2:1-101:12
+INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:2:1-101:12
+INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:2:1-101:12
+INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:2:1-101:12
 MERGED from [androidx.databinding:viewbinding:8.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\f707c85030cb66a19c1b7d3c1117d2ec\transformed\viewbinding-8.2.0\AndroidManifest.xml:2:1-7:12
-MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\2a6d07d62e2caf582521c6288b6fd6e0\transformed\play-services-location-21.1.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\56d3a00a9127ec26f1d8a5ed3175f152\transformed\play-services-location-21.3.0\AndroidManifest.xml:2:1-8:12
 MERGED from [com.google.android.material:material:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\32d37733358be13be96d1159931937ff\transformed\material-1.13.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\6966d1da13a580b7c4836f7dc1e4739c\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
 MERGED from [pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:2:1-19:12
+MERGED from [com.airbnb.android:lottie:6.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\6aa5c6785ae66141620873f10bdf3d58\transformed\lottie-6.3.0\AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\83aba39b3737a95337fe09b938eb6b3e\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e9c87f54f5fa3f7f7389939100d7d93\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
-MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:16:1-35:12
 MERGED from [androidx.recyclerview:recyclerview:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\f1fa6aeb17057bc478e3eb1632c1167f\transformed\recyclerview-1.3.1\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.viewpager2:viewpager2:1.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\df247f55a3e256b1451ccd102d2b6112\transformed\viewpager2-1.1.0\AndroidManifest.xml:2:1-7:12
-MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:16:1-24:12
-MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\468ad3fbdcd347ddcd11292f58fcf18d\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:2:1-6:12
-MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:16:1-26:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3318ed55839fe479f826b3f2a893287a\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\53b60ff59baeac9ae71bec8ad27a6c7d\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.activity:activity:1.8.2] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d8de87348cb2348b40b2d45dc84c8253\transformed\activity-1.8.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\293eee82552cae18ff0cd41de2bfb7b6\transformed\activity-ktx-1.8.2\AndroidManifest.xml:2:1-7:12
@@ -77,8 +78,8 @@ ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifes
 		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:6:22-78
 uses-permission#android.permission.INTERNET
 ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:7:5-67
-MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:24:5-67
-MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:21:5-66
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:21:5-66
 	android:name
 		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:7:22-64
 uses-permission#android.permission.POST_NOTIFICATIONS
@@ -97,37 +98,57 @@ uses-permission#android.permission.CALL_PHONE
 ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:11:5-69
 	android:name
 		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:11:22-66
-uses-feature#android.hardware.location.gps
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:13:5-15:36
-	android:required
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:15:9-33
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:12:5-65
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
 	android:name
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:14:9-53
-uses-feature#android.hardware.telephony
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:12:22-62
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:13:5-76
+	android:name
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:13:22-73
+uses-feature#android.hardware.location.gps
 ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:16:5-18:36
 	android:required
 		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:18:9-33
 	android:name
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:17:9-50
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:17:9-53
+uses-feature#android.hardware.telephony
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:19:5-21:36
+	android:required
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:21:9-33
+	android:name
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:20:9-50
+uses-feature#android.hardware.camera
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:22:5-24:36
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+	android:required
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:24:9-33
+	android:name
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:23:9-47
 application
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:20:5-74:19
-INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:20:5-74:19
-MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\2a6d07d62e2caf582521c6288b6fd6e0\transformed\play-services-location-21.1.0\AndroidManifest.xml:7:5-20
-MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\2a6d07d62e2caf582521c6288b6fd6e0\transformed\play-services-location-21.1.0\AndroidManifest.xml:7:5-20
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:26:5-99:19
+INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:26:5-99:19
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\56d3a00a9127ec26f1d8a5ed3175f152\transformed\play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\56d3a00a9127ec26f1d8a5ed3175f152\transformed\play-services-location-21.3.0\AndroidManifest.xml:6:5-20
 MERGED from [com.google.android.material:material:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\32d37733358be13be96d1159931937ff\transformed\material-1.13.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\32d37733358be13be96d1159931937ff\transformed\material-1.13.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\6966d1da13a580b7c4836f7dc1e4739c\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\6966d1da13a580b7c4836f7dc1e4739c\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
 MERGED from [pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:11:5-17:19
 MERGED from [pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:11:5-17:19
-MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:36:5-42:19
-MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:36:5-42:19
-MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:19:5-23:19
-MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:19:5-23:19
-MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\468ad3fbdcd347ddcd11292f58fcf18d\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:5:5-20
-MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\468ad3fbdcd347ddcd11292f58fcf18d\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:5:5-20
-MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:20:5-24:19
-MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.airbnb.android:lottie:6.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\6aa5c6785ae66141620873f10bdf3d58\transformed\lottie-6.3.0\AndroidManifest.xml:7:5-20
+MERGED from [com.airbnb.android:lottie:6.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\6aa5c6785ae66141620873f10bdf3d58\transformed\lottie-6.3.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:31:5-34:19
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:31:5-34:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3318ed55839fe479f826b3f2a893287a\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3318ed55839fe479f826b3f2a893287a\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\e84a61e45858ccd9cd4cf34e0516e97a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
@@ -147,121 +168,141 @@ MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\c
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\bbe90ebd85da979bf530d385ec14a03d\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:27:9-35
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:33:9-35
 	android:label
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:25:9-41
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:31:9-41
 	android:fullBackupContent
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:23:9-54
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:29:9-54
 	android:roundIcon
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:26:9-54
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:32:9-54
 	tools:targetApi
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:29:9-29
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:35:9-29
 	android:icon
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:24:9-49
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:30:9-49
 	android:allowBackup
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:21:9-35
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:27:9-35
 	android:theme
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:28:9-45
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:34:9-45
 	android:dataExtractionRules
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:22:9-65
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:28:9-65
 meta-data#com.google.android.geo.API_KEY
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:31:9-33:71
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:37:9-39:71
 	android:value
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:33:13-68
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:39:13-68
 	android:name
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:32:13-58
-activity#com.taxihub.OnboardingActivity
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:36:9-46:20
-	android:screenOrientation
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:38:13-49
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:38:13-58
+activity#com.taxihub.SplashActivity
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:42:9-50:20
 	android:exported
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:41:13-36
-	android:configChanges
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:40:13-59
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:44:13-36
 	android:theme
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:39:13-62
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:45:13-69
 	android:name
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:37:13-47
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:43:13-43
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:42:13-45:29
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:46:13-49:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:43:17-69
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:47:17-69
 	android:name
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:43:25-66
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:47:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:44:17-77
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:48:17-77
 	android:name
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:44:27-74
-activity#com.taxihub.MainActivity
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:48:9-53:20
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:48:27-74
+activity#com.taxihub.OnboardingActivity
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:55:9-65:20
 	android:screenOrientation
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:51:13-49
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:57:13-49
 	android:exported
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:50:13-37
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:60:13-36
+	android:configChanges
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:59:13-59
 	android:theme
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:52:13-61
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:58:13-62
 	android:name
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:49:13-41
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:56:13-47
+activity#com.taxihub.MainActivity
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:67:9-72:20
+	android:screenOrientation
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:70:13-49
+	android:exported
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:69:13-37
+	android:theme
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:71:13-61
+	android:name
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:68:13-41
+activity#com.taxihub.UpdateDriverNameActivity
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:74:9-78:40
+	android:screenOrientation
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:76:13-49
+	android:exported
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:78:13-37
+	android:theme
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:77:13-61
+	android:name
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:75:13-53
 activity#com.taxihub.DriverProfileActivity
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:56:9-60:58
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:81:9-85:58
 	android:screenOrientation
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:59:13-49
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:84:13-49
 	android:parentActivityName
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:60:13-55
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:85:13-55
 	android:exported
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:58:13-37
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:83:13-37
 	android:name
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:57:13-50
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:82:13-50
 activity#com.taxihub.TripSummaryActivity
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:62:9-66:58
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:87:9-91:58
 	android:screenOrientation
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:65:13-49
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:90:13-49
 	android:parentActivityName
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:66:13-55
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:91:13-55
 	android:exported
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:64:13-37
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:89:13-37
 	android:name
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:63:13-48
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:88:13-48
 service#com.taxihub.services.LocationTrackingService
-ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:68:9-72:56
+ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:93:9-97:56
 	android:enabled
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:70:13-35
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:95:13-35
 	android:exported
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:71:13-37
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:96:13-37
 	android:foregroundServiceType
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:72:13-53
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:97:13-53
 	android:name
-		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:69:13-61
+		ADDED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml:94:13-61
 uses-sdk
 INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml
 INJECTED from C:\Users\pc\AndroidStudioProjects\Taxihub\app\src\main\AndroidManifest.xml
 MERGED from [androidx.databinding:viewbinding:8.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\f707c85030cb66a19c1b7d3c1117d2ec\transformed\viewbinding-8.2.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.databinding:viewbinding:8.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\f707c85030cb66a19c1b7d3c1117d2ec\transformed\viewbinding-8.2.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\2a6d07d62e2caf582521c6288b6fd6e0\transformed\play-services-location-21.1.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\2a6d07d62e2caf582521c6288b6fd6e0\transformed\play-services-location-21.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\56d3a00a9127ec26f1d8a5ed3175f152\transformed\play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\56d3a00a9127ec26f1d8a5ed3175f152\transformed\play-services-location-21.3.0\AndroidManifest.xml:4:5-44
 MERGED from [com.google.android.material:material:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\32d37733358be13be96d1159931937ff\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.material:material:1.13.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\32d37733358be13be96d1159931937ff\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\6966d1da13a580b7c4836f7dc1e4739c\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\6966d1da13a580b7c4836f7dc1e4739c\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
 MERGED from [pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:7:5-9:41
 MERGED from [pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.airbnb.android:lottie:6.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\6aa5c6785ae66141620873f10bdf3d58\transformed\lottie-6.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie:6.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\6aa5c6785ae66141620873f10bdf3d58\transformed\lottie-6.3.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\83aba39b3737a95337fe09b938eb6b3e\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\83aba39b3737a95337fe09b938eb6b3e\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e9c87f54f5fa3f7f7389939100d7d93\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e9c87f54f5fa3f7f7389939100d7d93\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:26:5-43
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:26:5-43
 MERGED from [androidx.recyclerview:recyclerview:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\f1fa6aeb17057bc478e3eb1632c1167f\transformed\recyclerview-1.3.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.recyclerview:recyclerview:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\f1fa6aeb17057bc478e3eb1632c1167f\transformed\recyclerview-1.3.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.viewpager2:viewpager2:1.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\df247f55a3e256b1451ccd102d2b6112\transformed\viewpager2-1.1.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.viewpager2:viewpager2:1.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\df247f55a3e256b1451ccd102d2b6112\transformed\viewpager2-1.1.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:18:5-43
-MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:18:5-43
-MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\468ad3fbdcd347ddcd11292f58fcf18d\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:4:5-43
-MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\468ad3fbdcd347ddcd11292f58fcf18d\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:4:5-43
-MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:18:5-43
-MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3318ed55839fe479f826b3f2a893287a\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3318ed55839fe479f826b3f2a893287a\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
 MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\53b60ff59baeac9ae71bec8ad27a6c7d\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\53b60ff59baeac9ae71bec8ad27a6c7d\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.activity:activity:1.8.2] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d8de87348cb2348b40b2d45dc84c8253\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
@@ -357,41 +398,41 @@ ADDED from [pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-mil
 	android:name
 		ADDED from [pub.devrel:easypermissions:3.0.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\add5fe818a9e40c471b7b1fbdb180363\transformed\easypermissions-3.0.0\AndroidManifest.xml:13:13-86
 uses-permission#android.permission.ACCESS_NETWORK_STATE
-ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:23:5-79
+ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:20:5-78
 	android:name
-		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:23:22-76
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:20:22-76
 uses-feature#0x00020000
-ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:26:5-28:35
+ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:22:5-24:33
 	android:glEsVersion
-		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:27:9-41
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:23:8-40
 	android:required
-		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:28:9-32
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:24:8-31
 queries
-ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:30:5-34:15
+ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:27:5-30:15
 package#com.google.android.apps.maps
-ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:33:9-64
+ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:29:7-61
 	android:name
-		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:33:18-61
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:29:16-59
 uses-library#org.apache.http.legacy
-ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:39:9-41:40
+ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:33:7-86
 	android:required
-		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:41:13-37
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:33:59-83
 	android:name
-		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\71506cc4d43a717e712dee38fee18e3a\transformed\play-services-maps-18.2.0\AndroidManifest.xml:40:13-50
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1e1f84dfd4942ad31246621a67a46666\transformed\play-services-maps-19.2.0\AndroidManifest.xml:33:21-58
 activity#com.google.android.gms.common.api.GoogleApiActivity
-ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
 	android:exported
-		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
 	android:theme
-		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
 	android:name
-		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\c14b9cbca5a1f5b5d784ecdbe72e2391\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\d247d8a7395801152e02b9bea2b24f08\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
 meta-data#com.google.android.gms.version
-ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
 	android:value
-		ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
 	android:name
-		ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3f4a7622cc128d613181645e004a84a0\transformed\play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\cc637b5ff43e81549d1a90305e17989b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
 provider#androidx.startup.InitializationProvider
 ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\3e3312bb10321221684c86c0fa39f351\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
 MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\e84a61e45858ccd9cd4cf34e0516e97a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
@@ -482,16 +523,6 @@ action#androidx.profileinstaller.action.BENCHMARK_OPERATION
 ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
 	android:name
 		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\1c9da6ed473534a88dded4f2935b49c3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
-uses-permission#android.permission.CAMERA
-ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
-	android:name
-		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:22-62
-uses-feature#android.hardware.camera
-ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
-	android:required
-		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:27:9-33
-	android:name
-		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:26:9-47
 uses-feature#android.hardware.camera.front
 ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pc\.gradle\caches\9.0-milestone-1\transforms\95d1e0ccaf56501234731369ab35da9c\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
 	android:required

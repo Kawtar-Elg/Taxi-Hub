@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.taxihub.app-mergeDebugResources-43:/values-en/values-en.xml",
+            "outputFile": "com.taxihub.app-mergeDebugResources-44:/values-en/values-en.xml",
             "map": [
                 {
                     "source": "C:\\Users\\pc\\AndroidStudioProjects\\Taxihub\\app\\src\\main\\res\\values-en\\strings.xml",

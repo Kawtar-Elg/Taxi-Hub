@@ -1,8 +1,25 @@
 {
     "logs": [
         {
-            "outputFile": "com.taxihub.app-mergeDebugResources-43:/values-ms/values-ms.xml",
+            "outputFile": "com.taxihub.app-mergeDebugResources-44:/values-ms/values-ms.xml",
             "map": [
+                {
+                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\d247d8a7395801152e02b9bea2b24f08\\transformed\\play-services-base-18.5.0\\res\\values-ms\\values.xml",
+                    "from": {
+                        "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
+                        "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+                        "startOffsets": "193,295,464,590,692,860,988,1104,1207,1388,1493,1664,1795,1962,2133,2196,2256",
+                        "endColumns": "101,168,125,101,167,127,115,102,180,104,170,130,166,170,62,59,78",
+                        "endOffsets": "294,463,589,691,859,987,1103,1206,1387,1492,1663,1794,1961,2132,2195,2255,2334"
+                    },
+                    "to": {
+                        "startLines": "47,48,49,50,51,52,53,54,56,57,58,59,60,61,62,63,64",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "4402,4508,4681,4811,4917,5089,5221,5341,5594,5779,5888,6063,6198,6369,6544,6611,6675",
+                        "endColumns": "105,172,129,105,171,131,119,106,184,108,174,134,170,174,66,63,82",
+                        "endOffsets": "4503,4676,4806,4912,5084,5216,5336,5443,5774,5883,6058,6193,6364,6539,6606,6670,6753"
+                    }
+                },
                 {
                     "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\32d37733358be13be96d1159931937ff\\transformed\\material-1.13.0\\res\\values-ms\\values-ms.xml",
                     "from": {
@@ -23,7 +40,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\3f4a7622cc128d613181645e004a84a0\\transformed\\play-services-basement-18.1.0\\res\\values-ms\\values.xml",
+                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\cc637b5ff43e81549d1a90305e17989b\\transformed\\play-services-basement-18.4.0\\res\\values-ms\\values.xml",
                     "from": {
                         "startLines": "4",
                         "startColumns": "0",
@@ -71,23 +88,6 @@
                         "startOffsets": "3357,3452,3554,3651,3761,3867,3985,12539",
                         "endColumns": "94,101,96,109,105,117,114,100",
                         "endOffsets": "3447,3549,3646,3756,3862,3980,4095,12635"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\c14b9cbca5a1f5b5d784ecdbe72e2391\\transformed\\play-services-base-18.1.0\\res\\values-ms\\values.xml",
-                    "from": {
-                        "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
-                        "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
-                        "startOffsets": "193,295,464,590,692,860,988,1104,1207,1388,1493,1664,1795,1962,2133,2196,2256",
-                        "endColumns": "101,168,125,101,167,127,115,102,180,104,170,130,166,170,62,59,78",
-                        "endOffsets": "294,463,589,691,859,987,1103,1206,1387,1492,1663,1794,1961,2132,2195,2255,2334"
-                    },
-                    "to": {
-                        "startLines": "47,48,49,50,51,52,53,54,56,57,58,59,60,61,62,63,64",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "4402,4508,4681,4811,4917,5089,5221,5341,5594,5779,5888,6063,6198,6369,6544,6611,6675",
-                        "endColumns": "105,172,129,105,171,131,119,106,184,108,174,134,170,174,66,63,82",
-                        "endOffsets": "4503,4676,4806,4912,5084,5216,5336,5443,5774,5883,6058,6193,6364,6539,6606,6670,6753"
                     }
                 }
             ]

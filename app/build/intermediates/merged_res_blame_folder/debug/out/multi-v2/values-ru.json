@@ -1,10 +1,27 @@
 {
     "logs": [
         {
-            "outputFile": "com.taxihub.app-mergeDebugResources-43:/values-ru/values-ru.xml",
+            "outputFile": "com.taxihub.app-mergeDebugResources-44:/values-ru/values-ru.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\c14b9cbca5a1f5b5d784ecdbe72e2391\\transformed\\play-services-base-18.1.0\\res\\values-ru\\values.xml",
+                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\cc637b5ff43e81549d1a90305e17989b\\transformed\\play-services-basement-18.4.0\\res\\values-ru\\values.xml",
+                    "from": {
+                        "startLines": "4",
+                        "startColumns": "0",
+                        "startOffsets": "195",
+                        "endColumns": "152",
+                        "endOffsets": "347"
+                    },
+                    "to": {
+                        "startLines": "57",
+                        "startColumns": "4",
+                        "startOffsets": "5531",
+                        "endColumns": "156",
+                        "endOffsets": "5683"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\d247d8a7395801152e02b9bea2b24f08\\transformed\\play-services-base-18.5.0\\res\\values-ru\\values.xml",
                     "from": {
                         "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
                         "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
@@ -88,23 +105,6 @@
                         "endLines": "7,35,36,37,38,46,47,48,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,138,139,140",
                         "endColumns": "12,77,77,83,90,96,136,91,74,65,98,76,62,77,117,60,64,56,69,60,69,72,58,53,115,56,61,53,73,127,87,86,102,91,85,136,83,84,133,90,75,53,50,65,71,77,70,81,79,75,76,76,106,88,72,89,94,73,80,92,54,80,65,85,84,61,63,62,71,97,91,94,92,87,90,57,54,79,93,75,78",
                         "endOffsets": "426,3221,3299,3383,3474,4298,4435,4527,6875,6941,7040,7117,7180,7258,7376,7437,7502,7559,7629,7690,7760,7833,7892,7946,8062,8119,8181,8235,8309,8437,8525,8612,8715,8807,8893,9030,9114,9199,9333,9424,9500,9554,9605,9671,9743,9821,9892,9974,10054,10130,10207,10284,10391,10480,10553,10643,10738,10812,10893,10986,11041,11122,11188,11274,11359,11421,11485,11548,11620,11718,11810,11905,11998,12086,12177,12235,12290,12370,12546,12622,12701"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\3f4a7622cc128d613181645e004a84a0\\transformed\\play-services-basement-18.1.0\\res\\values-ru\\values.xml",
-                    "from": {
-                        "startLines": "4",
-                        "startColumns": "0",
-                        "startOffsets": "195",
-                        "endColumns": "152",
-                        "endOffsets": "347"
-                    },
-                    "to": {
-                        "startLines": "57",
-                        "startColumns": "4",
-                        "startOffsets": "5531",
-                        "endColumns": "156",
-                        "endOffsets": "5683"
                     }
                 }
             ]

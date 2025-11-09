@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.taxihub.app-mergeDebugResources-43:/values-en-rCA/values-en-rCA.xml",
+            "outputFile": "com.taxihub.app-mergeDebugResources-44:/values-en-rCA/values-en-rCA.xml",
             "map": [
                 {
                     "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\bbe90ebd85da979bf530d385ec14a03d\\transformed\\core-1.13.0\\res\\values-en-rCA\\values-en-rCA.xml",

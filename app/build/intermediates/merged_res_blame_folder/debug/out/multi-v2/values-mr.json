@@ -1,23 +1,23 @@
 {
     "logs": [
         {
-            "outputFile": "com.taxihub.app-mergeDebugResources-43:/values-mr/values-mr.xml",
+            "outputFile": "com.taxihub.app-mergeDebugResources-44:/values-mr/values-mr.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\c14b9cbca5a1f5b5d784ecdbe72e2391\\transformed\\play-services-base-18.1.0\\res\\values-mr\\values.xml",
+                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\cc637b5ff43e81549d1a90305e17989b\\transformed\\play-services-basement-18.4.0\\res\\values-mr\\values.xml",
                     "from": {
-                        "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
-                        "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
-                        "startOffsets": "193,296,460,579,687,828,945,1049,1142,1288,1392,1542,1662,1797,1946,2002,2064",
-                        "endColumns": "102,163,118,107,140,116,103,92,145,103,149,119,134,148,55,61,76",
-                        "endOffsets": "295,459,578,686,827,944,1048,1141,1287,1391,1541,1661,1796,1945,2001,2063,2140"
+                        "startLines": "4",
+                        "startColumns": "0",
+                        "startOffsets": "195",
+                        "endColumns": "138",
+                        "endOffsets": "333"
                     },
                     "to": {
-                        "startLines": "47,48,49,50,51,52,53,54,56,57,58,59,60,61,62,63,64",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "4368,4475,4643,4766,4878,5023,5144,5252,5492,5642,5750,5904,6028,6167,6320,6380,6446",
-                        "endColumns": "106,167,122,111,144,120,107,96,149,107,153,123,138,152,59,65,80",
-                        "endOffsets": "4470,4638,4761,4873,5018,5139,5247,5344,5637,5745,5899,6023,6162,6315,6375,6441,6522"
+                        "startLines": "55",
+                        "startColumns": "4",
+                        "startOffsets": "5349",
+                        "endColumns": "142",
+                        "endOffsets": "5487"
                     }
                 },
                 {
@@ -38,20 +38,20 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\3f4a7622cc128d613181645e004a84a0\\transformed\\play-services-basement-18.1.0\\res\\values-mr\\values.xml",
+                    "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\d247d8a7395801152e02b9bea2b24f08\\transformed\\play-services-base-18.5.0\\res\\values-mr\\values.xml",
                     "from": {
-                        "startLines": "4",
-                        "startColumns": "0",
-                        "startOffsets": "195",
-                        "endColumns": "138",
-                        "endOffsets": "333"
+                        "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
+                        "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+                        "startOffsets": "193,296,460,579,687,828,945,1049,1142,1288,1392,1542,1662,1797,1946,2002,2064",
+                        "endColumns": "102,163,118,107,140,116,103,92,145,103,149,119,134,148,55,61,76",
+                        "endOffsets": "295,459,578,686,827,944,1048,1141,1287,1391,1541,1661,1796,1945,2001,2063,2140"
                     },
                     "to": {
-                        "startLines": "55",
-                        "startColumns": "4",
-                        "startOffsets": "5349",
-                        "endColumns": "142",
-                        "endOffsets": "5487"
+                        "startLines": "47,48,49,50,51,52,53,54,56,57,58,59,60,61,62,63,64",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "4368,4475,4643,4766,4878,5023,5144,5252,5492,5642,5750,5904,6028,6167,6320,6380,6446",
+                        "endColumns": "106,167,122,111,144,120,107,96,149,107,153,123,138,152,59,65,80",
+                        "endOffsets": "4470,4638,4761,4873,5018,5139,5247,5344,5637,5745,5899,6023,6162,6315,6375,6441,6522"
                     }
                 },
                 {

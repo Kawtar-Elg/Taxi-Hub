@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.taxihub.app-mergeDebugResources-43:/values-v23/values-v23.xml",
+            "outputFile": "com.taxihub.app-mergeDebugResources-44:/values-v23/values-v23.xml",
             "map": [
                 {
                     "source": "C:\\Users\\pc\\.gradle\\caches\\9.0-milestone-1\\transforms\\2191c9ec2b73947ecedd989f51898753\\transformed\\cardview-1.0.0\\res\\values-v23\\values-v23.xml",

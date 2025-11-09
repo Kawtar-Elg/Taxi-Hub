@@ -887,6 +887,29 @@ attr logo
 attr logoAdjustViewBounds
 attr logoDescription
 attr logoScaleType
+attr lottieAnimationViewStyle
+attr lottie_asyncUpdates
+attr lottie_autoPlay
+attr lottie_cacheComposition
+attr lottie_clipTextToBoundingBox
+attr lottie_clipToCompositionBounds
+attr lottie_colorFilter
+attr lottie_defaultFontFileExtension
+attr lottie_enableMergePathsForKitKatAndAbove
+attr lottie_fallbackRes
+attr lottie_fileName
+attr lottie_ignoreDisabledSystemAnimations
+attr lottie_imageAssetsFolder
+attr lottie_loop
+attr lottie_progress
+attr lottie_rawRes
+attr lottie_renderMode
+attr lottie_repeatCount
+attr lottie_repeatMode
+attr lottie_speed
+attr lottie_url
+attr lottie_useCompositionFrameRate
+attr mapColorScheme
 attr mapId
 attr mapType
 attr marginBottomSystemWindowInsets
@@ -3630,6 +3653,7 @@ drawable abc_vector_test
 drawable age_group
 drawable avd_hide_password
 drawable avd_show_password
+drawable bg_input_field
 drawable bg_skip_button
 drawable bottom_panel_background
 drawable btn_checkbox_checked_mtrl
@@ -3682,33 +3706,49 @@ drawable ic_call_answer_video
 drawable ic_call_answer_video_low
 drawable ic_call_decline
 drawable ic_call_decline_low
+drawable ic_camera
 drawable ic_check_circle
 drawable ic_clear_black_24
 drawable ic_clock_black_24dp
+drawable ic_close
 drawable ic_distance
 drawable ic_driver
+drawable ic_edit_profile
+drawable ic_email
 drawable ic_expand_less_22px
 drawable ic_expand_more_22px
 drawable ic_experience
+drawable ic_history
+drawable ic_home
+drawable ic_info
 drawable ic_keyboard_black_24dp
 drawable ic_license
+drawable ic_location
+drawable ic_logout
 drawable ic_m3_chip_check
 drawable ic_m3_chip_checked_circle
 drawable ic_m3_chip_close
+drawable ic_menu
 drawable ic_money
 drawable ic_mtrl_arrow_circle
 drawable ic_mtrl_checked_circle
 drawable ic_mtrl_chip_checked_black
 drawable ic_mtrl_chip_checked_circle
 drawable ic_mtrl_chip_close_circle
+drawable ic_my_location
+drawable ic_person
 drawable ic_phone
 drawable ic_phone_call
 drawable ic_play
+drawable ic_route
+drawable ic_save
 drawable ic_scan
 drawable ic_search_black_24
+drawable ic_settings
 drawable ic_share
 drawable ic_star
 drawable ic_stop
+drawable ic_support
 drawable ic_taxi
 drawable ic_time
 drawable ic_verified
@@ -3775,6 +3815,7 @@ drawable mtrl_switch_thumb_unchecked_pressed
 drawable mtrl_switch_track
 drawable mtrl_switch_track_decoration
 drawable mtrl_tabs_default_indicator
+drawable nav_header_background
 drawable navigation_empty_icon
 drawable notification_action_background
 drawable notification_bg
@@ -3890,6 +3931,7 @@ id autoCompleteToEnd
 id autoCompleteToStart
 id autoHide
 id autoLimit
+id automatic
 id availableSpace
 id barrier
 id baseline
@@ -3902,16 +3944,24 @@ id bounce
 id bounceBoth
 id bounceEnd
 id bounceStart
+id btnCalculateRoute
+id btnCancel
+id btnChangePhoto
+id btnCurrentLocation
 id btnNewTrip
 id btnNext
+id btnOpenDrawer
+id btnSaveChanges
 id btnShareReceipt
-id btnStartStop
+id btnStartTrip
+id btnStopTrip
 id btnViewProfile
 id buttonPanel
 id cache_measures
 id callMeasure
 id cancel_button
-id cardView
+id cardDriverProfile
+id cardRoutePlanning
 id carryVelocity
 id center
 id centerCrop
@@ -3967,6 +4017,7 @@ id disableHome
 id disableIntraAutoTransition
 id disablePostScroll
 id disableScroll
+id disabled
 id disjoint
 id dragAnticlockwise
 id dragClockwise
@@ -3976,6 +4027,7 @@ id dragLeft
 id dragRight
 id dragStart
 id dragUp
+id drawerLayout
 id dropdown_menu
 id easeIn
 id easeInOut
@@ -3986,12 +4038,19 @@ id edit_query
 id edit_text_id
 id elastic
 id embed
+id enabled
 id end
 id endToStart
 id enterAlways
 id enterAlwaysCollapsed
 id entireSpace
 id escape
+id etEmail
+id etEndPoint
+id etFirstName
+id etLastName
+id etPhone
+id etStartPoint
 id exitUntilCollapsed
 id expand_activities_button
 id expanded_menu
@@ -4008,6 +4067,7 @@ id fitXY
 id fixed
 id flip
 id floating
+id follow_system
 id forever
 id fragment_container_view_tag
 id frost
@@ -4020,6 +4080,7 @@ id graph_wrap
 id group_divider
 id grouping
 id groups
+id hardware
 id headerBackground
 id header_title
 id hidden
@@ -4050,12 +4111,15 @@ id item_touch_helper_previous_elevation
 id ivCallButton
 id ivDriverPhoto
 id ivDriverProfile
+id ivNavDriverProfile
 id ivOnboarding
 id ivQRCode
 id jumpToEnd
 id jumpToStart
 id labeled
 id layout
+id layoutEstimatedPrice
+id layoutTaximeter
 id left
 id leftToRight
 id legacy
@@ -4065,6 +4129,8 @@ id line3
 id linear
 id listMode
 id list_item
+id lottieSplash
+id lottie_layer_name
 id m3_side_sheet
 id map
 id marquee
@@ -4125,6 +4191,15 @@ id mtrl_picker_text_input_range_start
 id mtrl_picker_title_text
 id mtrl_view_tag_bottom_padding
 id multiply
+id nav_about
+id nav_earnings
+id nav_home
+id nav_logout
+id nav_profile
+id nav_settings
+id nav_support
+id nav_trip_history
+id navigationView
 id navigation_bar_item_active_indicator_view
 id navigation_bar_item_content_container
 id navigation_bar_item_icon_container
@@ -4191,7 +4266,9 @@ id radio
 id ratio
 id rectangles
 id report_drawn
+id restart
 id retreat
+id reverse
 id reverseSawtooth
 id right
 id rightToLeft
@@ -4237,6 +4314,7 @@ id snackbar_action
 id snackbar_text
 id snap
 id snapMargins
+id software
 id south
 id spacer
 id special_effects_controller_view_tag
@@ -4317,7 +4395,12 @@ id tvDescription
 id tvDistance
 id tvDriverName
 id tvDriverRating
+id tvEstimatedDistance
+id tvEstimatedDuration
+id tvEstimatedPrice
 id tvFare
+id tvNavDriverName
+id tvNavDriverRating
 id tvProfileAge
 id tvProfileExperience
 id tvProfileLicense
@@ -4492,7 +4575,9 @@ layout abc_tooltip
 layout activity_driver_profile
 layout activity_main
 layout activity_onboarding
+layout activity_splash
 layout activity_trip_summary
+layout activity_update_driver_name
 layout custom_dialog
 layout design_bottom_navigation_item
 layout design_bottom_sheet_dialog
@@ -4565,6 +4650,7 @@ layout mtrl_picker_text_input_date
 layout mtrl_picker_text_input_date_range
 layout mtrl_search_bar
 layout mtrl_search_view
+layout nav_header
 layout notification_action
 layout notification_action_tombstone
 layout notification_template_custom_big
@@ -4577,8 +4663,10 @@ layout select_dialog_singlechoice_material
 layout support_simple_spinner_dropdown_item
 layout zxing_barcode_scanner
 layout zxing_capture
+menu drawer_menu
 mipmap ic_launcher_round
 plurals mtrl_badge_content_description
+raw splash_animation
 raw zxing_beep
 string abc_action_bar_home_description
 string abc_action_bar_up_description
@@ -6178,7 +6266,8 @@ styleable LinearProgressIndicator indeterminateAnimationType indicatorDirectionL
 styleable ListPopupWindow android_dropDownHorizontalOffset android_dropDownVerticalOffset
 styleable LoadingImageView circleCrop imageAspectRatio imageAspectRatioAdjust
 styleable LoadingIndicator containerColor containerHeight containerWidth indicatorColor indicatorSize
-styleable MapAttrs ambientEnabled backgroundColor cameraBearing cameraMaxZoomPreference cameraMinZoomPreference cameraTargetLat cameraTargetLng cameraTilt cameraZoom latLngBoundsNorthEastLatitude latLngBoundsNorthEastLongitude latLngBoundsSouthWestLatitude latLngBoundsSouthWestLongitude liteMode mapId mapType uiCompass uiMapToolbar uiRotateGestures uiScrollGestures uiScrollGesturesDuringRotateOrZoom uiTiltGestures uiZoomControls uiZoomGestures useViewLifecycle zOrderOnTop
+styleable LottieAnimationView lottie_asyncUpdates lottie_autoPlay lottie_cacheComposition lottie_clipTextToBoundingBox lottie_clipToCompositionBounds lottie_colorFilter lottie_defaultFontFileExtension lottie_enableMergePathsForKitKatAndAbove lottie_fallbackRes lottie_fileName lottie_ignoreDisabledSystemAnimations lottie_imageAssetsFolder lottie_loop lottie_progress lottie_rawRes lottie_renderMode lottie_repeatCount lottie_repeatMode lottie_speed lottie_url lottie_useCompositionFrameRate
+styleable MapAttrs ambientEnabled backgroundColor cameraBearing cameraMaxZoomPreference cameraMinZoomPreference cameraTargetLat cameraTargetLng cameraTilt cameraZoom latLngBoundsNorthEastLatitude latLngBoundsNorthEastLongitude latLngBoundsSouthWestLatitude latLngBoundsSouthWestLongitude liteMode mapColorScheme mapId mapType uiCompass uiMapToolbar uiRotateGestures uiScrollGestures uiScrollGesturesDuringRotateOrZoom uiTiltGestures uiZoomControls uiZoomGestures useViewLifecycle zOrderOnTop
 styleable MaterialAlertDialog backgroundInsetBottom backgroundInsetEnd backgroundInsetStart backgroundInsetTop backgroundTint
 styleable MaterialAlertDialogTheme materialAlertDialogBodyTextStyle materialAlertDialogButtonSpacerVisibility materialAlertDialogTheme materialAlertDialogTitleIconStyle materialAlertDialogTitlePanelStyle materialAlertDialogTitleTextStyle
 styleable MaterialAutoCompleteTextView android_inputType android_popupElevation dropDownBackgroundTint simpleItemLayout simpleItemSelectedColor simpleItemSelectedRippleColor simpleItems

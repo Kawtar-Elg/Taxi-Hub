@@ -4,16 +4,20 @@ package com.taxihub.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.EditText;
 import android.widget.ImageButton;
+import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.cardview.widget.CardView;
-import androidx.coordinatorlayout.widget.CoordinatorLayout;
+import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.google.android.material.button.MaterialButton;
+import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import com.google.android.material.imageview.ShapeableImageView;
+import com.google.android.material.navigation.NavigationView;
 import com.taxihub.R;
 import java.lang.NullPointerException;
 import java.lang.Override;
@@ -21,19 +25,52 @@ import java.lang.String;
 
 public final class ActivityMainBinding implements ViewBinding {
   @NonNull
-  private final CoordinatorLayout rootView;
+  private final DrawerLayout rootView;
 
   @NonNull
-  public final MaterialButton btnStartStop;
+  public final MaterialButton btnCalculateRoute;
+
+  @NonNull
+  public final MaterialButton btnCurrentLocation;
+
+  @NonNull
+  public final FloatingActionButton btnOpenDrawer;
+
+  @NonNull
+  public final MaterialButton btnStartTrip;
+
+  @NonNull
+  public final MaterialButton btnStopTrip;
 
   @NonNull
   public final ImageButton btnViewProfile;
 
   @NonNull
-  public final CardView cardView;
+  public final CardView cardDriverProfile;
+
+  @NonNull
+  public final CardView cardRoutePlanning;
+
+  @NonNull
+  public final DrawerLayout drawerLayout;
+
+  @NonNull
+  public final EditText etEndPoint;
+
+  @NonNull
+  public final EditText etStartPoint;
 
   @NonNull
   public final ShapeableImageView ivDriverProfile;
+
+  @NonNull
+  public final LinearLayout layoutEstimatedPrice;
+
+  @NonNull
+  public final LinearLayout layoutTaximeter;
+
+  @NonNull
+  public final NavigationView navigationView;
 
   @NonNull
   public final TextView tvDistance;
@@ -45,31 +82,61 @@ public final class ActivityMainBinding implements ViewBinding {
   public final TextView tvDriverRating;
 
   @NonNull
+  public final TextView tvEstimatedDistance;
+
+  @NonNull
+  public final TextView tvEstimatedDuration;
+
+  @NonNull
+  public final TextView tvEstimatedPrice;
+
+  @NonNull
   public final TextView tvFare;
 
   @NonNull
   public final TextView tvTime;
 
-  private ActivityMainBinding(@NonNull CoordinatorLayout rootView,
-      @NonNull MaterialButton btnStartStop, @NonNull ImageButton btnViewProfile,
-      @NonNull CardView cardView, @NonNull ShapeableImageView ivDriverProfile,
-      @NonNull TextView tvDistance, @NonNull TextView tvDriverName,
-      @NonNull TextView tvDriverRating, @NonNull TextView tvFare, @NonNull TextView tvTime) {
+  private ActivityMainBinding(@NonNull DrawerLayout rootView,
+      @NonNull MaterialButton btnCalculateRoute, @NonNull MaterialButton btnCurrentLocation,
+      @NonNull FloatingActionButton btnOpenDrawer, @NonNull MaterialButton btnStartTrip,
+      @NonNull MaterialButton btnStopTrip, @NonNull ImageButton btnViewProfile,
+      @NonNull CardView cardDriverProfile, @NonNull CardView cardRoutePlanning,
+      @NonNull DrawerLayout drawerLayout, @NonNull EditText etEndPoint,
+      @NonNull EditText etStartPoint, @NonNull ShapeableImageView ivDriverProfile,
+      @NonNull LinearLayout layoutEstimatedPrice, @NonNull LinearLayout layoutTaximeter,
+      @NonNull NavigationView navigationView, @NonNull TextView tvDistance,
+      @NonNull TextView tvDriverName, @NonNull TextView tvDriverRating,
+      @NonNull TextView tvEstimatedDistance, @NonNull TextView tvEstimatedDuration,
+      @NonNull TextView tvEstimatedPrice, @NonNull TextView tvFare, @NonNull TextView tvTime) {
     this.rootView = rootView;
-    this.btnStartStop = btnStartStop;
+    this.btnCalculateRoute = btnCalculateRoute;
+    this.btnCurrentLocation = btnCurrentLocation;
+    this.btnOpenDrawer = btnOpenDrawer;
+    this.btnStartTrip = btnStartTrip;
+    this.btnStopTrip = btnStopTrip;
     this.btnViewProfile = btnViewProfile;
-    this.cardView = cardView;
+    this.cardDriverProfile = cardDriverProfile;
+    this.cardRoutePlanning = cardRoutePlanning;
+    this.drawerLayout = drawerLayout;
+    this.etEndPoint = etEndPoint;
+    this.etStartPoint = etStartPoint;
     this.ivDriverProfile = ivDriverProfile;
+    this.layoutEstimatedPrice = layoutEstimatedPrice;
+    this.layoutTaximeter = layoutTaximeter;
+    this.navigationView = navigationView;
     this.tvDistance = tvDistance;
     this.tvDriverName = tvDriverName;
     this.tvDriverRating = tvDriverRating;
+    this.tvEstimatedDistance = tvEstimatedDistance;
+    this.tvEstimatedDuration = tvEstimatedDuration;
+    this.tvEstimatedPrice = tvEstimatedPrice;
     this.tvFare = tvFare;
     this.tvTime = tvTime;
   }
 
   @Override
   @NonNull
-  public CoordinatorLayout getRoot() {
+  public DrawerLayout getRoot() {
     return rootView;
   }
 
@@ -94,9 +161,33 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.btnStartStop;
-      MaterialButton btnStartStop = ViewBindings.findChildViewById(rootView, id);
-      if (btnStartStop == null) {
+      id = R.id.btnCalculateRoute;
+      MaterialButton btnCalculateRoute = ViewBindings.findChildViewById(rootView, id);
+      if (btnCalculateRoute == null) {
+        break missingId;
+      }
+
+      id = R.id.btnCurrentLocation;
+      MaterialButton btnCurrentLocation = ViewBindings.findChildViewById(rootView, id);
+      if (btnCurrentLocation == null) {
+        break missingId;
+      }
+
+      id = R.id.btnOpenDrawer;
+      FloatingActionButton btnOpenDrawer = ViewBindings.findChildViewById(rootView, id);
+      if (btnOpenDrawer == null) {
+        break missingId;
+      }
+
+      id = R.id.btnStartTrip;
+      MaterialButton btnStartTrip = ViewBindings.findChildViewById(rootView, id);
+      if (btnStartTrip == null) {
+        break missingId;
+      }
+
+      id = R.id.btnStopTrip;
+      MaterialButton btnStopTrip = ViewBindings.findChildViewById(rootView, id);
+      if (btnStopTrip == null) {
         break missingId;
       }
 
@@ -106,15 +197,53 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.cardView;
-      CardView cardView = ViewBindings.findChildViewById(rootView, id);
-      if (cardView == null) {
+      id = R.id.cardDriverProfile;
+      CardView cardDriverProfile = ViewBindings.findChildViewById(rootView, id);
+      if (cardDriverProfile == null) {
+        break missingId;
+      }
+
+      id = R.id.cardRoutePlanning;
+      CardView cardRoutePlanning = ViewBindings.findChildViewById(rootView, id);
+      if (cardRoutePlanning == null) {
+        break missingId;
+      }
+
+      DrawerLayout drawerLayout = (DrawerLayout) rootView;
+
+      id = R.id.etEndPoint;
+      EditText etEndPoint = ViewBindings.findChildViewById(rootView, id);
+      if (etEndPoint == null) {
+        break missingId;
+      }
+
+      id = R.id.etStartPoint;
+      EditText etStartPoint = ViewBindings.findChildViewById(rootView, id);
+      if (etStartPoint == null) {
         break missingId;
       }
 
       id = R.id.ivDriverProfile;
       ShapeableImageView ivDriverProfile = ViewBindings.findChildViewById(rootView, id);
       if (ivDriverProfile == null) {
+        break missingId;
+      }
+
+      id = R.id.layoutEstimatedPrice;
+      LinearLayout layoutEstimatedPrice = ViewBindings.findChildViewById(rootView, id);
+      if (layoutEstimatedPrice == null) {
+        break missingId;
+      }
+
+      id = R.id.layoutTaximeter;
+      LinearLayout layoutTaximeter = ViewBindings.findChildViewById(rootView, id);
+      if (layoutTaximeter == null) {
+        break missingId;
+      }
+
+      id = R.id.navigationView;
+      NavigationView navigationView = ViewBindings.findChildViewById(rootView, id);
+      if (navigationView == null) {
         break missingId;
       }
 
@@ -136,6 +265,24 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tvEstimatedDistance;
+      TextView tvEstimatedDistance = ViewBindings.findChildViewById(rootView, id);
+      if (tvEstimatedDistance == null) {
+        break missingId;
+      }
+
+      id = R.id.tvEstimatedDuration;
+      TextView tvEstimatedDuration = ViewBindings.findChildViewById(rootView, id);
+      if (tvEstimatedDuration == null) {
+        break missingId;
+      }
+
+      id = R.id.tvEstimatedPrice;
+      TextView tvEstimatedPrice = ViewBindings.findChildViewById(rootView, id);
+      if (tvEstimatedPrice == null) {
+        break missingId;
+      }
+
       id = R.id.tvFare;
       TextView tvFare = ViewBindings.findChildViewById(rootView, id);
       if (tvFare == null) {
@@ -148,8 +295,12 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityMainBinding((CoordinatorLayout) rootView, btnStartStop, btnViewProfile,
-          cardView, ivDriverProfile, tvDistance, tvDriverName, tvDriverRating, tvFare, tvTime);
+      return new ActivityMainBinding((DrawerLayout) rootView, btnCalculateRoute, btnCurrentLocation,
+          btnOpenDrawer, btnStartTrip, btnStopTrip, btnViewProfile, cardDriverProfile,
+          cardRoutePlanning, drawerLayout, etEndPoint, etStartPoint, ivDriverProfile,
+          layoutEstimatedPrice, layoutTaximeter, navigationView, tvDistance, tvDriverName,
+          tvDriverRating, tvEstimatedDistance, tvEstimatedDuration, tvEstimatedPrice, tvFare,
+          tvTime);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -9,12 +9,18 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
     <uses-permission android:name="android.permission.CALL_PHONE" />
-    
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+
     <uses-feature
         android:name="android.hardware.location.gps"
         android:required="false" />
     <uses-feature
         android:name="android.hardware.telephony"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera"
         android:required="false" />
 
     <application
@@ -31,6 +37,19 @@
         <meta-data
             android:name="com.google.android.geo.API_KEY"
             android:value="AIzaSyBbZFFh3itefek-FSpOllGF1-8kpTE55hc" />
+
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
 
 
         <activity
@@ -51,6 +70,12 @@
             android:screenOrientation="portrait"
             android:theme="@style/Theme.TaxiHub.NoActionBar">
         </activity>
+
+        <activity
+            android:name=".UpdateDriverNameActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaxiHub.NoActionBar"
+            android:exported="false" />
 
 
         <activity
